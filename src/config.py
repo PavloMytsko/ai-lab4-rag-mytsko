@@ -21,7 +21,7 @@ LLM_MODEL = "qwen2.5:3b"
 
 # Початкові значення — уточнимо після оцінювання пошуку
 TOP_K = 5
-THRESHOLD = 0.59
+THRESHOLD = 0.55
 RETRIEVAL_CONFIG = "B"
 RETRIEVAL_METHOD = "hybrid"
 
