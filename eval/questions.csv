@@ -1,0 +1,16 @@
+qid,question,pages,type,reference_answer
+q01,What three major types of roles do managers perform in organizations?,12,fact,"Interpersonal, informational, and decisional roles."
+q02,"How many steps are in the systematic decision-making process, and what are they?",24,fact,"Six steps: recognize the need for a decision, generate alternatives, analyze alternatives, select one, implement it, and evaluate its effectiveness."
+q03,Who developed the Competing Values Framework?,107,fact,Kim Cameron and Robert Quinn.
+q04,What is management?,12,definition,"Management is the process of planning, organizing, directing, and controlling employee activities together with other resources to achieve organizational goals."
+q05,What is business ethics?,145,definition,Business ethics is the area of applied ethics focused on real-world business situations and the context in which transactions occur.
+q06,What is ethics?,145,definition,Ethics is the code of moral principles and values governing what a person or group regards as right or wrong.
+q07,"What managerial skills are required, and how does their importance change across management levels?",9;10,multi_page,"Managers need technical, human-relations, and conceptual skills. Senior managers rely more on conceptual skills, while first-line managers rely more on technical skills; human-relations skills remain important for working with people."
+q08,How do corporate social responsibility and stakeholder management complement each other?,133;135,multi_page,"CSR extends corporate responsibility beyond profit to people and the environment, while stakeholder management identifies and considers the groups affected by organizational actions. Together they integrate social obligations and stakeholder interests into decisions."
+q09,Which two trade-offs determine the position of an organizational culture in the Competing Values Framework?,104,paraphrase,"External versus internal focus, and flexibility versus stability and control."
+q10,"How can a company adapt its international operations at worldwide, regional, or individual country level?",180,paraphrase,"It can use a global strategy with similar worldwide operations, a regional strategy adapted to regions, or a local strategy adapted to specific countries."
+q11,For which type of decisions should managers use a systematic decision-making process?,24,fact,For nonprogrammed decisions; programmed decisions can often use established rules or mental shortcuts.
+q12,What is a stakeholder?,135,definition,"A stakeholder is any group or individual who can affect or is affected by an organization's strategies, transactions, or activities."
+q13,What percentage of Ukrainian companies used AI for management decisions in 2026?,,unanswerable,
+q14,Which management software platform had the largest global market share in 2026?,,unanswerable,
+q15,Who received the Global Management Innovation Award in 2025?,,unanswerable,
