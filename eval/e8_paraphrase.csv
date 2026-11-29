@@ -1,0 +1,13 @@
+qid,original_question,paraphrase,gold_pages,original_top5,paraphrase_top5,original_hit5,paraphrase_hit5
+q01,What three major types of roles do managers perform in organizations?,Which three categories of roles do managers take on at work?,12,12;12;3;8;7,12;8;3;3;5,1,1
+q02,"How many steps are in the systematic decision-making process, and what are they?",List the stages of systematic decision-making and give their total number.,24,24;31;30;44;45,24;31;25;17;29,1,1
+q03,Who developed the Competing Values Framework?,Who are the authors of the Competing Values Framework?,107,103;104;51;25;160,103;104;105;118;136,0,0
+q04,What is management?,How does the textbook define management?,12,74;3;74;1;51,74;70;149;49;130,0,0
+q05,What is business ethics?,How does the textbook define ethics as applied to business?,145,115;116;145;116;145,115;116;132;145;116,1,1
+q06,What is ethics?,What does the term ethics mean?,145,116;145;115;145;147,145;21;117;35;116,1,1
+q07,"What managerial skills are required, and how does their importance change across management levels?","Which skills do managers need, and which matter more at different management levels?",9;10,9;9;10;11;10,10;9;9;10;11,1,1
+q08,How do corporate social responsibility and stakeholder management complement each other?,How do corporate social responsibilities and attention to affected groups reinforce each other in company decisions?,133;135,135;132;133;135;135,133;132;135;140;142,1,1
+q09,Which two trade-offs determine the position of an organizational culture in the Competing Values Framework?,What are the two dimensions used to classify organizational cultures in the Competing Values Framework?,104,103;104;107;103;131,103;103;107;104;109,1,1
+q10,"How can a company adapt its international operations at worldwide, regional, or individual country level?","What strategic approaches let a firm organize international operations at the global, regional, or country level?",180,180;180;158;152;153,180;180;153;100;153,1,1
+q11,For which type of decisions should managers use a systematic decision-making process?,Which category of managerial decisions calls for a systematic approach?,24,24;31;44;30;45,31;24;43;44;20,1,1
+q12,What is a stakeholder?,Who counts as a stakeholder in an organization?,135,135;135;136;135;136,135;136;135;135;137,1,1
