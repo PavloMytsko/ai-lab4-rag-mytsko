@@ -1,0 +1,55 @@
+qid,mode,answer,pages,top_score,t_retr,t_gen,label,citation_ok
+q01,rag,"Менеджери в організаціях виконують три головні типи ролей: інтерпересення, інформаційні та рішення. [стор. 12]",12;12;3;8;7,0.7279,0.079,19.754,,
+q01,llm,"Managers in organizations typically perform three major types of roles: 
+
+1. Interpersonal roles
+2. Informational roles
+3. Decisional roles",,,0.000,17.339,,
+q02,rag,"The systematic decision-making process includes six steps:
+
+1. Recognize that a decision needs to be made.
+2. Generate multiple alternatives.
+3. Analyze the alternatives.
+4. Select an alternative.
+5. Implement the selected alternative.
+6. Evaluate its effectiveness. [стор. 24]",24;31;30;44;45,0.6180,0.041,210.870,,
+q02,llm,"The systematic decision-making process typically includes 6 steps: 
+
+1. Identify the problem
+2. Gather information
+3. Develop alternatives
+4. Select an alternative
+5. Implement the decision
+6. Evaluate the outcome",,,0.000,17.433,,
+q03,rag,Компетентнішнішнішнішнішнішнішнішнішнішні Кембер аж Роберт Quinn розробили Фреймворк Загалівних Загаліннях. [стор. 103],103;104;51;25;160,0.6028,0.038,213.794,,
+q03,llm,The Competing Values Framework was developed by Robert E. House.,,,0.000,6.302,,
+q04,rag,НЕМАЄ У ДОКУМЕНТІ,74;3;74;1;51,0.6249,0.064,201.606,,
+q04,llm,Management is the process of directing the activities of people or resources to achieve organizational goals.,,,0.000,6.676,,
+q05,rag,"Business ethics is the applied field of ethics that focuses on real-world situations and the context and environment in which transactions occur. It involves applying our values to the way we conduct business, aiming to ensure that our actions are in line with our moral principles and values, and that they reflect what is right and wrong. [стор. 116]",115;116;145;116;145,0.7175,0.053,208.433,,
+q05,llm,"Business ethics are the moral principles that govern the conduct of a business and its stakeholders. It involves the ethical decision-making in business practices, including treating employees ethically, dealing honestly with customers and competitors, and contributing to society in a positive way.",,,0.000,16.991,,
+q06,rag,"Ethics essentially involves how we act, live, lead our lives, and treat others. Our choices and decision-making processes and our moral principles and values that govern our behaviors regarding what is right and wrong are also part of ethics. [стор. 116]",116;145;115;145;147,0.6314,0.037,181.192,,
+q06,llm,Ethics refers to the system of moral principles that tells people how to act in a right and proper manner.,,,0.000,8.412,,
+q07,rag,"Ключові манагерські навички, які потрібні, розподілені по різним етапам манагерської картири:
+
+1. Концепційні навички (conceptual skills) - це навички, які включають уміння організувати та аналізувати інформацію для змішування ефективності організації. Ці навички важливі для організації департаментів та фігування, щоб організація може працювати як едина система. Навички цієї категорії важливі для організації департаментів та фігування [стор. 9]",9;9;10;11;10,0.7530,0.077,232.799,,
+q07,llm,"At lower management levels, technical skills and the ability to manage specific tasks are crucial. As you move up the management hierarchy, soft skills like leadership, communication, and strategic thinking become more important. At the top, skills in innovation, strategic planning, and the ability to influence and motivate a wide range of stakeholders are essential.",,,0.000,23.110,,
+q08,rag,"Corporate social responsibility (CSR) and stakeholder management complement each other as complementary approaches. Stakeholder theory suggests that corporations should treat all their constituencies fairly, which can strengthen companies' reputations, customer relations, and performance in the marketplace. CSR is described as a belief that corporations have a social responsibility beyond pure profit. It involves firms taking action to help people and the environment. Stakeholder management, on the other hand, is a process of identifying and managing the interests of all groups or individuals who can affect or are affected by an organization's strategies, major transactions, and activities. These groups include employees, suppliers, customers, shareholders, the government, media, and others. By integrating CSR into stakeholder management, organizations can ensure that their actions align with their stakeholders' expectations and values, thereby enhancing their legitimacy and reputation. This approach also helps in aligning the organization's objectives with those of its stakeholders, leading to better performance and more ethical business practices. [стор. 135]",135;132;133;135;135,0.7388,0.088,230.507,,
+q08,llm,"Corporate Social Responsibility (CSR) and stakeholder management complement each other by ensuring that a company considers the interests of all its stakeholders (employees, customers, suppliers, etc.) in its decision-making, aligning with its social and environmental goals. This holistic approach helps in building long-term trust and sustainability.",,,0.000,23.102,,
+q09,rag,Відповідь: Flexibility versus stability/control determine the position of an organizational culture in the Competing Values Framework. [стор. 103],103;104;107;103;131,0.7560,0.071,113.229,,
+q09,llm,"In the Competing Values Framework, the two main trade-offs that determine an organizational culture are between Control and Autonomy, and Efficiency and Relationship Orientation.",,,0.000,13.257,,
+q10,rag,"Компанії можуть адаптувати свій інт’ернітний розподіл на всеронійний, регіонільний або на країнний рівень. На всеронійний рівень, компанії можуть використовувати глобальну стратегію, де всі операції та активи вправляються знати, щоб зменшувати вартост та забезпечувати економії масштабів та сфер. На регіонільному рівні, компанії можуть адаптувати свою стратегію до регіональних потреб, що включає використання регіональних платформ та інші регіональні розподіли. [стор. 180]",180;180;158;152;153,0.6621,0.050,288.432,,
+q10,llm,"A company can adapt its international operations at various levels by:
+
+1. Worldwide: By aligning its core values, mission, and strategies with global trends and regulations.
+2. Regional: Through localized marketing strategies, product offerings, and cultural considerations tailored to specific regions.
+3. Individual Country: By understanding local laws, customs, and consumer behaviors, and adjusting operations accordingly.",,,0.000,27.011,,
+q11,rag,Для непрограмованих рішень менеджери повинні використовувати систематичний процес рішення. [стор. 31],24;31;44;30;45,0.6163,0.065,125.975,,
+q11,llm,Managers should use a systematic decision-making process for complex or high-risk decisions.,,,0.000,8.888,,
+q12,rag,"Stakeholder - це будь-яка група чи особа, що впливає або вплинує на стратегії, головні транзакції та дії компанії. Вони можуть вплинувати на рішення компанії або відповідати на ними. Stakeholder може бути користувачем, посиланням, розрахунковою, владиною, медіа або іншими. [стор. 135]",135;135;136;135;136,0.7848,0.038,200.387,,
+q12,llm,A stakeholder is an individual or group that can affect or is affected by the achievement of an organization's objectives.,,,0.000,10.266,,
+q13,rag,НЕМАЄ У ДОКУМЕНТІ,,0.4166,0.047,0.000,,
+q13,llm,"I'm sorry, but as of now, I don't have specific data on the percentage of Ukrainian companies using AI for management decisions in 2026. Such detailed and up-to-date statistics are not readily available in my current database.",,,0.000,18.460,,
+q14,rag,НЕМАЄ У ДОКУМЕНТІ,,0.4926,0.036,0.000,,
+q14,llm,"In 2026, the management software platform with the largest global market share is expected to be Microsoft Azure.",,,0.000,11.452,,
+q15,rag,НЕМАЄ У ДОКУМЕНТІ,,0.4902,0.051,0.000,,
+q15,llm,"I'm sorry, but there is no information available for the year 2025 as it is not a real year. The Global Management Innovation Award is an annual award, so it would have been given out in 2024. Please check for the 2024 winner.",,,0.000,22.002,,
